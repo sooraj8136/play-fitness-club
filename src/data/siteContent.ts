@@ -1,7 +1,7 @@
 export const siteContent = {
   brand: {
     name: 'PLAY Fitness Club',
-    logo: '/images/PLAY_Fitness_Club_Logo.png',
+    logo: '/images/Yellow PLAY Fitness Club Logo.png',
     trainerImage: '/images/Burgundy_Hoodie_Console_Portrait.png',
     heroImage: '/images/Cinematic_No_Pain_No_Gain_Gym_Portrait_copy.png',
     athleteImage: '/images/Cinematic_No_Pain_No_Gain_Gym_Portrait_copy_(1).png',
@@ -39,20 +39,20 @@ export const siteContent = {
     ],
   },
   programs: {
-    eyebrow: 'PICK YOUR PLAY',
+    // eyebrow: 'PICK YOUR PLAY',
     title: 'TRAIN WITH PURPOSE',
     description: 'Focused sessions. Better movement. Results you can feel.',
     primaryCta: 'View programs',
     secondaryCta: 'Join now',
     cards: [
-      { title: 'Strength training', tag: 'POWER / 01', imagePosition: 'center' },
-      { title: 'Functional fitness', tag: 'MOVE / 02', imagePosition: '65% center' },
-      { title: 'Personal training', tag: 'FOCUS / 03', imagePosition: '35% center' },
+      { title: 'Strength training', imagePosition: 'center' },
+      { title: 'Functional fitness', imagePosition: '65% center' },
+      { title: 'Personal training', imagePosition: '35% center' },
     ],
   },
   trainer: {
-    eyebrow: 'MEET YOUR TRAINER',
-    name: 'ALEX RAHMAN',
+    // eyebrow: 'MEET YOUR TRAINER',
+    name: 'TRAINER NAME',
     role: 'Head coach / movement specialist',
     bio: 'I coach the person, not just the workout. Together we build strength that fits your life, your body, and your biggest goals.',
     stats: [
