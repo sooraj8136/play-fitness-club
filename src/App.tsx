@@ -328,16 +328,17 @@ function App() {
             </div>
             <div className="hero-bottom relative z-30 grid gap-4 border-t border-white/10 pt-5 pb-6 lg:grid-cols-[1fr_auto_1fr] lg:items-end lg:gap-8 lg:pb-0">
               <p className="max-w-xs text-xs leading-relaxed text-white/55 sm:text-sm">{siteContent.hero.description}</p>
-              {/* <div className="hero-member-badge flex items-center gap-3">
-                <div className="flex -space-x-3">
-                  {[siteContent.brand.heroImage, siteContent.brand.trainerImage, siteContent.brand.heroImage].map((image, index) => (
-                    <div key={`${image}-${index}`} className="h-10 w-10 overflow-hidden rounded-full border-2 border-[#0a0a0a] bg-[#252525] shadow-[0_8px_24px_rgba(0,0,0,.45)] sm:h-12 sm:w-12"><img src={image} alt="PLAY member" className="h-full w-full object-cover" style={{ objectPosition: `${index * 35}% center` }} /></div>
-                  ))}
-                </div>
-                <div className="font-mono-display text-[8px] uppercase leading-relaxed tracking-[0.12em] text-white/65 sm:text-[9px] sm:tracking-[0.16em]"><strong className="block text-white">{siteContent.hero.memberCount}</strong>{siteContent.hero.memberLabel}</div>
-              </div> */}
               <div className="hero-scroll flex items-center gap-3 font-mono-display text-[8px] uppercase tracking-[0.16em] text-white/35"></div>
-              <div className="hero-cta flex w-full justify-start lg:justify-end"><ArrowCta href="#contact">{siteContent.hero.secondaryCta}</ArrowCta></div>
+              <div className="hero-cta flex w-full justify-start lg:justify-end">
+                <div className="hero-member-badge flex items-center gap-3">
+                  <div className="flex -space-x-3">
+                    {[siteContent.brand.heroImage, siteContent.brand.trainerImage, siteContent.brand.heroImage].map((image, index) => (
+                      <div key={`${image}-${index}`} className="h-10 w-10 overflow-hidden rounded-full border-2 border-[#0a0a0a] bg-[#252525] shadow-[0_8px_24px_rgba(0,0,0,.45)] sm:h-12 sm:w-12"><img src={image} alt="PLAY member" className="h-full w-full object-cover" style={{ objectPosition: `${index * 35}% center` }} /></div>
+                    ))}
+                  </div>
+                  <div className="font-mono-display text-[8px] uppercase leading-relaxed tracking-[0.12em] text-white/65 sm:text-[9px] sm:tracking-[0.16em]"><strong className="block text-white">{siteContent.hero.memberCount}</strong>{siteContent.hero.memberLabel}</div>
+                </div>
+              </div>
             </div>
           </div>
         </section>
